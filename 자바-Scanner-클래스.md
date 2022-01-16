@@ -24,15 +24,15 @@
 <br>
 <br>
 
-`nextInt();`
+`sc.nextInt();`
 - 정수 입력 받을 때 사용
 
-`nextDouble();`
+`sc.nextDouble();`
 - 실수 입력 받을 때 사용
 
-`nextLine();`
+`sc.nextLine();`
 - 문자열 전체를 입력 받을 때 사용
 
-`hasNext();`
+`sc.hasNext();`
 - EOF (End of File), 입력값을 얼마나 받을지 명시하지 않을 경우 사용
 <br>
