@@ -1,28 +1,16 @@
-	주홍글씨	중분류	꿀팁	데이터	소스	확정적내용	경고	내comment	아이디어	예시	기본색상	추가할만한색상	추가할만한색상	추가할만한색상
-참고:	p. : 	"오라클로 배우는 데이터베이스 입문" 책 기준으로 내용이 나와있는 페이지를 표시 함.						자료형(p.39)			자료형 - 기타			
-	임시 메모		sqlplus /nolog	SQL 프롬프트 상태가됨		conn sys as sysdba 하고 암호 oracle		connected. 라고 나오고						
-														
-				lsnrctl services	해서 xe는 확인되지만		status 가 blocked 임을 확인함							
-			설정파일을 바꾸는 법 관련인데.. 실패											
-		한글계정일때 우회방법 참고(오라클 설치에 대해서는 댓글에 누가 해서 잘된거 같긴한데 확실하진 않음)						https://keizwer.tistory.com/295						
-			>> 환경변수 temp tmp 의 한글 경로를 임시로 영어로 바꿔놓는 방법임											
-	학습 순서 - Table, 데이터 부의 crud 후에 후반부 진행													
-[선 공지]	자리의 윈계정 한글이면 영어계정 추가 후 하세요. 집에서 세팅할때도 마찬가지.													
-[선 확인]	자리에 오라클이 이미 깔려있는지 확인													
-[준비]	선 공지	오라클 알려드리기 전에 집이나 노트북, 학원 pc에 설치하지 마세요. 삭제가 어려움. 다른버전 설치도 마찬가지로 안됨. 하시려면 g11-xe나 se 버전으로 설치												
-	오라클 다운	오라클 홈피 다운도 있으나 출판사 홈피의 한개짜리 파일 645비트로 진행 예정				다운:	http://www.easyspub.co.kr/20_Menu/BookView/282/PUB							
-							주의: 파일 한개짜리말고 두개짜리로 하자. 아직 테스트는 안해봄. 한개짜리는 시도해봄. but 내 노트북이 한글계정이라 설치 실패함.							
-	오라클 설치	설치 자체는 계정 설정 제외하고는 주의할건 없음. 교과서 참고하여 진행.												
-	sqldeveloper 다운	오라클 홈-서포트-sw다운-developer tool-sql developer-Windows 64-bit with JDK 8 included												
-	sqldeveloper 설치	간단함			sqldeveloper 단축키				SQL DEVELOPER 에서 기존 테이블의 데이터를 INSERT 문으로 뽑아내는 방법					
-	sqldeveloper 실행, system 계정으로 접속 정보 추가			좌상단 + 눌러서 정보 추가하고(sid를 orcl 로 바꿔야하는거 주의) 비번은 저장할려면 하고 테스트 성공확인 후 저장 후 완료.										
+									
 "사용자, 권한, 
 롤 관리(p.398)"	학습용 계정 만들기	1.system / oracle 계정으로 접속		2.쿼리 실행	create user nyang4(id할꺼) identified by xxxx(암호할꺼);			3.권한 주기	grant resource, create session, create table to nyang4;			ALTER USER [유저명] DEFAULT TABLESPACE USERS QUOTA UNLIMITED ON USERS;		
 								(p.403~6)						
 	sqldeveloper 에 접속 정보 추가하기		좌상단 + 눌러서 정보 추가하고(sid를 orcl 로 바꿔야하는거 주의) 비번은 저장할려면 하고 테스트 성공확인 후 저장 후 완료.											
-	sqldeveloper 에 위 접속 정보로 접속하고 학습시작													
-TABLE	C (p.310)	생성		CREATE TABLE TEST(		ID VARCHAR2(4000),		VARCHAR2	4000 바이트까지. 가변길이.		BLOB	4기가까지 2진데이터 저장.		
-						PW CHAR(10),		CHAR	4000 바이트까지. 고정길이.		BFILE	4기가까지 2진데이터파일 저장.		
+	sqldeveloper 에 위 접속 정보로 접속하고 학습시작	
+
+												
+TABLE C (p.310)	생성
+CREATE TABLE TEST(ID VARCHAR2(4000),
+VARCHAR2 4000 바이트까지. 가변길이.
+BLOB	4기가까지 2진데이터 저장.		
+PW CHAR(10),		CHAR	4000 바이트까지. 고정길이.		BFILE	4기가까지 2진데이터파일 저장.		
 						NUM NUMBER(38),        		NUMBER	최대 +-38자릿수의 숫자 저장. 					
 						NUM2 NUMBER(4,2),			왼쪽 예시 경우 전체 숫자자리 4자리이고 그 중 두자리가 소숫점 자리라는 뜻.					
 						FLOATING_POINT NUMBER,			왼쪽 예시 경우 부동 소수점 자료형			부동소수점(참고)		
