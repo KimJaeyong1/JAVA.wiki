@@ -24,7 +24,8 @@ TOTTENHAMHOTSPUR_SQUAD
 	ResultSet rs = null;
 	
 	try {
-		String jdbcDriver = "jdbc:oracle:thin:@localhost:1521:orcl";
+		String jdbcDriver = "jdbc:oracle:thin:@127.0.0.1:1521:orcl";
+		// String jdbcDriver = "jdbc:oracle:thin:@localhost:1521:orcl";
 
 		String dbUser = "scott";
 		String dbPass = "tiger";
