@@ -98,10 +98,10 @@ NOORDER - 사용안함
 
 `시퀀스명.CURRVAL`
 
-변경
+시퀀스 변경
 
 `ALTER SEQUENCE 시퀀스명 옵션;`
 
-시퀀스 삭제
+###시퀀스 삭제
 
 `DROP SEQUENCE 시퀀스명;`
